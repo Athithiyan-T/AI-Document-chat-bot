@@ -66,36 +66,37 @@ Contributions are welcome! Feel free to fork this repository and submit a pull r
 
 ---
 
-## 📁 Project Sturture
+## 📁 Project Structure
 
-ai-doc-chat/
-│
-├── frontend/
-│ ├── src/
-│ │ ├── components/
-│ │ │ ├── ChatBox.jsx
-│ │ │ ├── FileUpload.jsx
-│ │ │ └── Loader.jsx
-│ │ ├── pages/
-│ │ │ └── Home.jsx
-│ │ ├── services/
-│ │ │ └── api.js
-│ │ ├── App.jsx
-│ │ └── main.jsx
-│ └── package.json
-│
-├── backend/
-│ ├── routes/
-│ │ ├── upload.py
-│ │ └── ask.py
-│ ├── services/
-│ │ ├── pdf_service.py
-│ │ ├── llm_service.py
-│ │ └── retrieval.py
-│ ├── utils/
-│ │ └── chunking.py
-│ ├── app.py
-│ └── requirements.txt
-│
-├── README.md
-└── .gitignore
+    ai-doc-chat/
+    │
+    ├── frontend/
+    │   ├── src/
+    │   │   ├── components/
+    │   │   │   ├── ChatBox.jsx
+    │   │   │   ├── FileUpload.jsx
+    │   │   │   └── Loader.jsx
+    │   │   ├── pages/
+    │   │   │   └── Home.jsx
+    │   │   ├── services/
+    │   │   │   └── api.js
+    │   │   ├── App.jsx
+    │   │   └── main.jsx
+    │   └── package.json
+    │
+    ├── backend/
+    │   ├── routes/
+    │   │   ├── upload.py
+    │   │   └── ask.py
+    │   ├── services/
+    │   │   ├── pdf_service.py
+    │   │   ├── llm_service.py
+    │   │   └── retrieval.py
+    │   ├── utils/
+    │   │   └── chunking.py
+    │   ├── app.py
+    │   └── requirements.txt
+    │
+    ├── README.md
+    └── .gitignore
+
